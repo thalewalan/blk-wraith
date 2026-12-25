@@ -3,7 +3,7 @@
 ### Encrypted Binary Research & Cryptographic Analysis Framework
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/thalewalan/blk-wraith/main/img/banner.png" width="100%" alt="blk-wraith animated gradient header" />
+  <img src="https://raw.githubusercontent.com/thalewalan/blk-wraith/main/img/banner.png" width="100%" alt="blk-wraith Repository Banner" />
 </p>
 
 <p align="center">
@@ -16,8 +16,6 @@
   <img src="https://img.shields.io/badge/Focus-Cryptographic%20Research-bd5cff?style=for-the-badge&amp;labelColor=0d1117" alt="Research">
   <img src="https://img.shields.io/badge/Use-Educational-6c3ce9?style=for-the-badge&amp;labelColor=0d1117" alt="Educational">
 </p>
-
----
 
 ## ◈ Overview
 
@@ -35,11 +33,9 @@ Its design emphasizes:
 - Integrity verification.
 - Modular Windows-oriented research components.
 
----
-
 ## ⌬ Features
 
-### 🔐 Cryptographic Architecture
+**🔐 Cryptographic Architecture**
 
 - AES-256-GCM authenticated encryption.
 - Confidentiality and integrity protection.
@@ -47,7 +43,7 @@ Its design emphasizes:
 - Authentication-tag verification.
 - Secure key lifecycle management.
 
-### 📦 Binary Research
+**📦 Binary Research**
 
 - Binary file inspection.
 - Structured file processing.
@@ -55,7 +51,7 @@ Its design emphasizes:
 - File integrity verification.
 - Reproducible laboratory experiments.
 
-### 🪟 Windows Research
+**🪟 Windows Research**
 
 - Windows PE format exploration.
 - Memory-safety considerations.
@@ -63,7 +59,7 @@ Its design emphasizes:
 - Binary structure inspection.
 - Defensive endpoint-security experimentation.
 
-### ⚙ Engineering Principles
+**⚙ Engineering Principles**
 
 - Modular architecture.
 - Separation of cryptographic components.
@@ -72,26 +68,24 @@ Its design emphasizes:
 - Reproducible testing.
 - Clear separation between encryption and file processing.
 
----
-
 ## ⎔ Installation (Arch Linux / EndeavourOS)
 
 `blk-wraith` is developed for Linux-based research environments and focuses on Windows binary artifacts. The following setup prepares a local Python environment on Arch Linux, EndeavourOS, or other Arch-based distributions.
 
-### 1. Install System Dependencies
+**1. Install System Dependencies**
 
 ```bash
 sudo pacman -Syu --needed git python python-pip
 ```
 
-### 2. Clone the Repository
+**2. Clone the Repository**
 
 ```bash
 git clone https://github.com/thalewalan/blk-wraith.git
 cd blk-wraith
 ```
 
-### 3. Set Up the Python Environment
+**3. Set Up the Python Environment**
 
 Use a virtual environment to keep project dependencies isolated from system packages:
 
@@ -108,7 +102,7 @@ If the repository includes a `requirements.txt`, install the declared dependenci
 pip install -r requirements.txt
 ```
 
-### 4. Configure Global Access
+**4. Configure Global Access**
 
 To run `blk-wraith` from any terminal directory, create a lightweight wrapper script in your local binary path:
 
@@ -133,66 +127,37 @@ Ensure `~/.local/bin` is present in your `$PATH`. You can verify the installatio
 blk-wraith --help
 ```
 
----
-
 ## ⏣ How it Works
 
 blk-wraith explores a cryptographic workflow based on authenticated encryption.
 
-### 1. Input Processing
+**1. Input Processing** — A selected research file is read as binary data and prepared for offline processing.
 
-A selected research file is read as binary data and prepared for offline processing.
+**2. Authenticated Encryption** — AES-256-GCM protects the contents, providing confidentiality through AES-256, integrity verification through authentication tags, and protection against undetected modification.
 
-### 2. Authenticated Encryption
+**3. Secure Key Management** — Encryption keys are handled separately from encrypted artifacts, emphasizing secure key generation, restricted key access, avoidance of hardcoded secrets, and secure handling of sensitive material.
 
-AES-256-GCM is used to protect the contents.
+**4. Integrity Verification** — During decryption, the authentication tag is verified before plaintext is accepted. Modified or corrupted encrypted data must fail authentication.
 
-The encryption process provides:
-
-- Confidentiality through AES-256.
-- Integrity verification through authentication tags.
-- Protection against undetected modification.
-
-### 3. Secure Key Management
-
-Encryption keys are handled separately from encrypted artifacts.
-
-The research implementation emphasizes:
-
-- Secure key generation.
-- Restricted key access.
-- Avoidance of hardcoded secrets.
-- Secure handling of sensitive material.
-
-### 4. Integrity Verification
-
-During decryption, the authentication tag is verified before plaintext is accepted.
-
-Modified or corrupted encrypted data must fail authentication.
-
-### 5. Binary Analysis
-
-Research artifacts can subsequently be inspected using offline binary-analysis tools in an isolated laboratory environment.
-
----
+**5. Binary Analysis** — Research artifacts can subsequently be inspected using offline binary-analysis tools in an isolated laboratory environment.
 
 ## ⚛ Usage Examples
 
 > The following examples illustrate a proposed offline file-encryption interface. They are illustrative rather than verified commands from an existing release.
 
-### 1. Display Help
+**1. Display Help**
 
 ```bash
 blk-wraith --help
 ```
 
-### 2. Display Version
+**2. Display Version**
 
 ```bash
 blk-wraith --version
 ```
 
-### 3. Encrypt a Test File
+**3. Encrypt a Test File**
 
 ```bash
 blk-wraith encrypt \
@@ -202,7 +167,7 @@ blk-wraith encrypt \
   --key-file lab.key
 ```
 
-### 4. Decrypt a Test File
+**4. Decrypt a Test File**
 
 ```bash
 blk-wraith decrypt \
@@ -211,7 +176,7 @@ blk-wraith decrypt \
   --key-file lab.key
 ```
 
-### 5. Verify File Integrity
+**5. Verify File Integrity**
 
 ```bash
 blk-wraith verify \
@@ -219,8 +184,6 @@ blk-wraith verify \
 ```
 
 These examples demonstrate offline cryptographic file processing. They do not perform executable loading or execution.
-
----
 
 ## 🔬 Technical Stack
 
@@ -233,13 +196,9 @@ These examples demonstrate offline cryptographic file processing. They do not pe
 | Key Management            | Secure external key handling     |
 | Testing                   | Isolated laboratory environments |
 
----
-
 ## 🛡 Security Considerations
 
 Cryptographic security depends on correct implementation and key management.
-
-Important considerations include:
 
 - Never reuse a GCM nonce with the same encryption key.
 - Never hardcode production encryption keys.
@@ -247,8 +206,6 @@ Important considerations include:
 - Protect key material against unauthorized access.
 - Avoid logging sensitive cryptographic information.
 - Use established cryptographic libraries rather than custom cryptographic primitives.
-
----
 
 ## 🗺 Development Roadmap
 
@@ -262,36 +219,15 @@ Important considerations include:
 - [ ] Technical documentation.
 - [ ] Continuous integration.
 
----
-
 ## ⚠ Disclaimer
 
 **blk-wraith is intended exclusively for educational research, cryptographic experimentation, defensive security analysis, and authorized laboratory environments.**
 
-The project must only be used on files and systems that the user owns or has explicit permission to examine.
-
-Unauthorized access, deployment, or use against third-party systems is prohibited.
-
-The developers and contributors assume no responsibility for misuse or unlawful activities involving this software.
-
----
+The project must only be used on files and systems that the user owns or has explicit permission to examine. Unauthorized access, deployment, or use against third-party systems is prohibited. The developers and contributors assume no responsibility for misuse or unlawful activities involving this software.
 
 ## 🤝 Contributing
 
-Contributions are welcome!
-
-Areas of interest include:
-
-- Cryptographic implementation improvements.
-- Binary-analysis research.
-- Documentation.
-- Security testing.
-- Memory-safety improvements.
-- Defensive security research.
-
-All contributions should follow secure development practices.
-
----
+Contributions are welcome! Areas of interest include cryptographic implementation improvements, binary-analysis research, documentation, security testing, memory-safety improvements, and defensive security research. All contributions should follow secure development practices.
 
 ## ✦ Credits & Inspiration
 
@@ -299,12 +235,8 @@ All contributions should follow secure development practices.
 - **Created by:** [thalewalan](https://github.com/thalewalan) — built out of curiosity, authorized lab research, and a focus on Windows/AD labs.
 - **Independence:** This is an independent personal project. It is not affiliated with or endorsed by Kairos Sec or Hack Smarter.
 
----
-
 <p align="center">
   <strong>⬡ blk-wraith</strong>
   <br>
   <em>Exploring the intersection of cryptography and binary security research.</em>
-  <br><br>
-  Built for research. Designed with security in mind.
 </p>
