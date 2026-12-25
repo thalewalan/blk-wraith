@@ -296,7 +296,7 @@ All contributions should follow secure development practices.
 ## ✦ Credits & Inspiration
 
 - **Conceptual inspiration:** [Kairos Evader](https://github.com/TeneBrae93/kairos_evader) by **Tyler Ramsbey** ([TeneBrae93](https://github.com/TeneBrae93)) — Kairos Sec / Hack Smarter.
-- **Created by:** [thalewalan](https://github.com/thalewalan) — built out of curiosity, authorized lab research, and a focus on cryptographic/binary engineering.
+- **Created by:** [thalewalan](https://github.com/thalewalan) — built out of curiosity, authorized lab research, and a focus on Windows/AD labs.
 - **Independence:** This is an independent personal project. It is not affiliated with or endorsed by Kairos Sec or Hack Smarter.
 
 ---
