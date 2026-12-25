@@ -3,7 +3,7 @@
 ### Encrypted Binary Research & Cryptographic Analysis Framework
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D1117,50:2A1B3D,100:8A5CFF&amp;height=180&amp;section=header&amp;text=blk-wraith&amp;fontSize=44&amp;fontColor=E6E6FA&amp;animation=fadeIn&amp;fontAlignY=35&amp;desc=Encrypted%20Binary%20Research%20%26%20Cryptographic%20Analysis&amp;descAlignY=55&amp;descSize=14" width="100%" alt="blk-wraith animated gradient header" />
+  <img src="https://raw.githubusercontent.com/thalewalan/blk-wraith/main/img/banner.png" width="100%" alt="blk-wraith animated gradient header" />
 </p>
 
 <p align="center">
